@@ -40,4 +40,6 @@ The implementation includes Python modules for histology processing, mesh constr
 
 ## JMM 2027 poster
 
-I’ll present HistoRange at the 2027 Joint Mathematics Meetings in Chicago on Thursday, January 14, from 3:30 to 5:00 p.m. CST. My poster is **number 382** in the JMM Exhibit Hall, part of the [AMS-PME Undergraduate Student Poster Session II](https://pme-math.org/uncategorized/pme-annual-conference-2027).
+I’ll present HistoRange at the 2027 Joint Mathematics Meetings in Chicago on Thursday, January 14, from 3:30 to 5:00 p.m. CST. My poster is **number 382** in the JMM Exhibit Hall, part of the AMS-PME Undergraduate Student Poster Session II.
+
+[Read the poster abstract in the JMM program](https://meetings.ams.org/math/jmm2027/meetingapp.cgi/Paper/72738).
