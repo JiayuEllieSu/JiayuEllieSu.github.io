@@ -3,7 +3,7 @@ layout: single
 title: "HistoRange: Histology-Guided Modeling of Anisotropic Diffusion and Effective Signaling Range in Spatial Transcriptomics"
 description: "A computational framework using histology-derived anisotropic transport to study spatial ligand-receptor signaling and assess effective signaling-range identifiability."
 date: 2026-10-29
-status: "Manuscript submitted to PLOS Computational Biology"
+status: "Manuscript submitted to PLOS Computational Biology · JMM 2027 poster"
 classes: wide
 author_profile: true
 ---
@@ -37,3 +37,7 @@ Biological tissue is not a homogeneous medium. Cells, fibers, boundaries, and mo
 The implementation includes Python modules for histology processing, mesh construction, finite-element transport, spatial inference, range estimation, and synthetic validation experiments.
 
 **[Explore the HistoRange code and documentation on GitHub](https://github.com/JiayuEllieSu/HistoRange)**
+
+## JMM 2027 poster
+
+I’ll present HistoRange at the 2027 Joint Mathematics Meetings in Chicago on Thursday, January 14, from 3:30 to 5:00 p.m. CST. My poster is **number 382** in the JMM Exhibit Hall, part of the [AMS-PME Undergraduate Student Poster Session II](https://pme-math.org/uncategorized/pme-annual-conference-2027).
