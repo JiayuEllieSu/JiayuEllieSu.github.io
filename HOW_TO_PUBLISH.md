@@ -2,9 +2,9 @@
 
 Add pages to `_research/` (research), `_projects/` (projects, expository papers, and lectures), `_writing/` (writing), and `_music/` (music).
 
-## Vlog
+## Blog
 
-Copy `_vlog/template.md` to a new file such as `_vlog/first-post.md`. Change the title and date, replace the sample text with Markdown, and remove `published: false` when ready. An optional `description` appears on the index. Commit to main. Posts appear newest first. Even unpublished files in this public repository are visible on GitHub.
+Copy `_blog/template.md` to a new file such as `_blog/first-post.md`. Change the title and date, replace the sample text with Markdown, and remove `published: false` when ready. An optional `description` appears on the index. Commit to main. Posts appear newest first. Even unpublished files in this public repository are visible on GitHub.
 
 ## Reflections
 

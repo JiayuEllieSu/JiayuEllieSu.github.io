@@ -1,19 +1,16 @@
 ---
-layout: single
-title: Vlog
+layout: null
 permalink: /vlog/
-description: Posts by Jiayu Ellie Su.
-classes: wide
-author_profile: false
+search: false
+sitemap: false
 ---
-
-{% assign posts_by_date = site.vlog | where_exp: "item", "item.published != false" | sort: "date" | reverse %}
-{% for entry in posts_by_date %}
-<article class="creative-entry">
-  <h3><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h3>
-  <p class="creative-entry__meta">{{ entry.date | date: "%B %-d, %Y" }}</p>
-  {% if entry.description %}<p>{{ entry.description | escape }}</p>{% endif %}
-</article>
-{% else %}
-<p class="creative-empty">No posts yet.</p>
-{% endfor %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Blog | Jiayu Ellie Su</title>
+  <link rel="canonical" href="{{ '/blog/' | absolute_url }}">
+  <meta http-equiv="refresh" content="0; url={{ '/blog/' | relative_url }}">
+</head>
+<body><a href="{{ '/blog/' | relative_url }}">Go to the blog</a></body>
+</html>

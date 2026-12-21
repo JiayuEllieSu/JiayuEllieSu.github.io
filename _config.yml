@@ -43,9 +43,9 @@ collections:
         music:
                 output: true
                 permalink: /music/:name/
-        vlog:
+        blog:
                 output: true
-                permalink: /vlog/:name/
+                permalink: /blog/:name/
 search: true
 
 defaults:
@@ -61,7 +61,7 @@ defaults:
 
        - scope:
                 path: ""
-                type: vlog
+                type: blog
          values:
                 layout: single
                 classes: wide

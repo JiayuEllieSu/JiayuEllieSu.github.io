@@ -16,7 +16,7 @@
     {{ head_markup | replace: 'assets/css/main.css', versioned_css }}
     {% include head/custom.html %}
     {% if site.search %}<link rel="stylesheet" href="{{ '/assets/css/search-results.css' | relative_url }}?v={{ revision }}">{% endif %}
-    {% if page.collection or page.url == '/vlog/' or page.url == '/writing/' or page.url == '/music/' or page.url == '/research.html' %}
+    {% if page.collection or page.url == '/blog/' or page.url == '/writing/' or page.url == '/music/' or page.url == '/research.html' %}
       <link rel="stylesheet" href="{{ '/assets/css/collections.css' | relative_url }}?v={{ revision }}">
     {% endif %}
     {% if page.url == '/projects/' %}
