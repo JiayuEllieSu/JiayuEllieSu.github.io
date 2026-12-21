@@ -4,9 +4,7 @@ date: 2026-12-21
 description: "A small question about the Reynolds number that gets surprisingly annoying when you try to write code for it."
 ---
 
-I called this page a vlog for about five minutes before realizing that would involve making videos. Anyway, hi.
-
-Here’s a question I’ve been thinking about while working on [Dimensional]({{ '/projects/dimensional/' | relative_url }}). Suppose I give a computer four quantities from fluid mechanics and ask it to combine them so the units cancel. I’d be pretty happy if it gave me the Reynolds number, ρUL/μ.
+Hi, welcome to my blog. I’ll start with a question that came up while working on [Dimensional]({{ '/projects/dimensional/' | relative_url }}). Suppose I give a computer four quantities from fluid mechanics and ask it to combine them so the units cancel. I’d be pretty happy if it gave me the Reynolds number, ρUL/μ.
 
 What if it gives me μ/(ρUL) instead?
 
