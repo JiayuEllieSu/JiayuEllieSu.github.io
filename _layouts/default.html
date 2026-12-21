@@ -10,14 +10,17 @@
 -->
 <html lang="{{ site.locale | slice: 0,2 | default: "en" }}" class="no-js">
   <head>
-    {% include head.html %}
+    {% assign revision = site.github.build_revision | default: site.time | url_encode %}
+    {% capture head_markup %}{% include head.html %}{% endcapture %}
+    {% assign versioned_css = 'assets/css/main.css?v=' | append: revision %}
+    {{ head_markup | replace: 'assets/css/main.css', versioned_css }}
     {% include head/custom.html %}
-    {% if site.search %}<link rel="stylesheet" href="{{ '/assets/css/search-results.css' | relative_url }}">{% endif %}
+    {% if site.search %}<link rel="stylesheet" href="{{ '/assets/css/search-results.css' | relative_url }}?v={{ revision }}">{% endif %}
     {% if page.collection or page.url == '/writing/' or page.url == '/music/' or page.url == '/research.html' %}
-      <link rel="stylesheet" href="{{ '/assets/css/collections.css' | relative_url }}">
+      <link rel="stylesheet" href="{{ '/assets/css/collections.css' | relative_url }}?v={{ revision }}">
     {% endif %}
     {% if page.url == '/projects/' %}
-      <link rel="stylesheet" href="{{ '/assets/css/work-index.css' | relative_url }}">
+      <link rel="stylesheet" href="{{ '/assets/css/work-index.css' | relative_url }}?v={{ revision }}">
     {% endif %}
     <meta name="google-site-verification" content="YIwti461_EhHim2ANY_4enF46Hv6GPrQKp5elHLmY5k" />
   </head>
@@ -45,7 +48,10 @@
     </div>
 
     </div>
-    {% include scripts.html %}
+    {% capture scripts_markup %}{% include scripts.html %}{% endcapture %}
+    {% assign search_store = 'lunr-store.js?v=' | append: revision %}
+    {% assign search_script = 'lunr-en.js?v=' | append: revision %}
+    {{ scripts_markup | replace: 'lunr-store.js', search_store | replace: 'lunr-en.js', search_script }}
 
   </body>
 </html>
