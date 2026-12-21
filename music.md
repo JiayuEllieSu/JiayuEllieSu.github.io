@@ -2,7 +2,7 @@
 layout: single
 title: Music
 permalink: /music/
-description: Musical background and compositions by Jiayu Ellie Su.
+description: Musical background, compositions, and reflections by Jiayu Ellie Su.
 classes: wide
 author_profile: false
 ---
@@ -48,4 +48,15 @@ Music has been a part of my life for as long as I can remember. I began learning
 
 For years, most of my musical experience centered on performing. I completed Level 9 piano performance with the Royal Conservatory of Music, won awards at piano competitions, and performed at Carnegie Hall several times. On cello, I have played in school, youth, and chamber orchestras, including as a section leader and soloist. I was selected for the Western Connecticut Middle School Regional Music Festival in both 2023 and 2024, ranking fourth among the selected cellists from more than 30 middle schools. I also played in a community cello ensemble, where performing alongside other cellists deepened my appreciation for harmony, blending, and the different roles a single instrument can take within a group. Together, these experiences gave me different ways of thinking about melody, harmony, and what each instrument contributes to an ensemble.
 
+## Reflections
+
 I became increasingly interested in writing music of my own. In ninth grade, I took a composition class at school that went beyond the AP Music Theory curriculum, which gave me the chance to explore more advanced ideas in harmony and composition. After years of learning and performing music written by other people, I found it especially exciting to start putting my own musical ideas together. Composition now feels like a way to bring together what I've learned from piano, violin, cello, and music theory.
+
+{% assign reflections = music_items | where: "category", "reflection" %}
+{% for entry in reflections %}
+<div class="creative-entry">
+  <h3><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h3>
+  {% if entry.date %}<p class="creative-entry__meta">{{ entry.date | date: "%B %Y" }}</p>{% endif %}
+  {% if entry.description %}<p>{{ entry.description | escape }}</p>{% endif %}
+</div>
+{% endfor %}

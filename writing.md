@@ -16,7 +16,8 @@ author_profile: false
 {% assign books = writing_items | where: "category", "book" %}
 
 {% if books.size > 0 %}
-## Book Manuscript
+## Selected Book Manuscripts
+{: #book-manuscript }
 
 {% for entry in books %}
 <article class="creative-entry creative-entry--book">
@@ -28,7 +29,8 @@ author_profile: false
 {% endfor %}
 {% endif %}
 
-## Poetry
+## Selected Poetry
+{: #poetry }
 {% if poetry.size > 0 %}
 {% for entry in poetry %}
 <div class="creative-entry verse-index">
@@ -41,7 +43,8 @@ author_profile: false
 {% endif %}
 
 {% if essays.size > 0 %}
-## Essays
+## Selected Essays
+{: #essays }
 {% for entry in essays %}
 <div class="creative-entry">
   <h3><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h3>
@@ -52,7 +55,8 @@ author_profile: false
 {% endif %}
 
 {% if creative_prose.size > 0 %}
-## Creative Prose
+## Selected Creative Prose
+{: #creative-prose }
 {% for entry in creative_prose %}
 <div class="creative-entry">
   <h3><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h3>
