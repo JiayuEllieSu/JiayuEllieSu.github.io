@@ -1,0 +1,12 @@
+{% assign work = include.entry %}
+<article class="work-row">
+  <div class="work-date">{% if work.display_date %}{{ work.display_date | escape }}{% else %}{{ work.date | date: "%b %Y" }}{% endif %}</div>
+  <div>
+    <h3><a href="{{ work.url | relative_url }}">{{ work.title | escape }}</a></h3>
+    {% if work.description %}<p>{{ work.description | escape }}</p>{% endif %}
+    <div class="work-resources">
+      {% if work.setting %}<span>{{ work.setting | escape }}</span>{% endif %}
+      {% if work.primary_url %}<a href="{% if work.primary_url contains "://" %}{{ work.primary_url | escape }}{% else %}{{ work.primary_url | relative_url }}{% endif %}">{{ work.primary_label | escape }}</a>{% if work.secondary_url %} <a href="{% if work.secondary_url contains "://" %}{{ work.secondary_url | escape }}{% else %}{{ work.secondary_url | relative_url }}{% endif %}">{{ work.secondary_label | escape }}</a>{% endif %}{% endif %}
+    </div>
+  </div>
+</article>
