@@ -12,13 +12,16 @@
   <head>
     {% include head.html %}
     {% include head/custom.html %}
+    {% if page.collection or page.url == '/writing/' or page.url == '/music/' or page.url == '/research.html' %}
+      <link rel="stylesheet" href="{{ '/assets/css/collections.css' | relative_url }}">
+    {% endif %}
     {% if page.url == '/projects/' %}
       <link rel="stylesheet" href="{{ '/assets/css/work-index.css' | relative_url }}">
     {% endif %}
     <meta name="google-site-verification" content="YIwti461_EhHim2ANY_4enF46Hv6GPrQKp5elHLmY5k" />
   </head>
 
-  <body class="layout--{{ page.layout | default: layout.layout }}{% if page.classes or layout.classes %}{{ page.classes | default: layout.classes | join: ' ' | prepend: ' ' }}{% endif %}">
+  <body class="{% if page.collection %}entry-page {% endif %}layout--{{ page.layout | default: layout.layout }}{% if page.classes or layout.classes %}{{ page.classes | default: layout.classes | join: ' ' | prepend: ' ' }}{% endif %}">
     {% include_cached skip-links.html %}
     <div class="reading-layout">
     {% include reading-nav.html %}

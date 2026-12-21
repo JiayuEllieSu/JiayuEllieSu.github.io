@@ -4,12 +4,10 @@ title: Music
 permalink: /music/
 description: Musical background and compositions by Jiayu Ellie Su.
 classes: wide
-author_profile: true
+author_profile: false
 ---
 
 ## Compositions
-
-<p class="site-note">This section is still a work in progress and currently includes only a small selection of my compositions. I'll add more pieces and scores as I prepare them for sharing.</p>
 
 {% assign music_items = site.music | sort: "date" | reverse %}
 {% assign compositions = music_items | where: "category", "composition" %}
@@ -21,7 +19,7 @@ author_profile: true
   {% if entry.date %}<p class="creative-entry__meta">{{ entry.date | date: "%B %Y" }}</p>{% endif %}
   {% if entry.description %}<p>{{ entry.description | escape }}</p>{% endif %}
   {% if entry.title == "String Quartet in D Major" %}
-  <audio controls preload="metadata" style="width: 100%; margin-top: 0.75rem;">
+  <audio controls preload="metadata" >
     <source src="{{ '/String%20Quartet%20in%20D%20major%20by%20Jiayu%20Ellie%20Su.mp3' | relative_url }}" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>

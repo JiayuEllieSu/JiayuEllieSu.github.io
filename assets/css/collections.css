@@ -1,0 +1,64 @@
+/* Collection indexes */
+.page__content > h2:first-child { margin-top: 0; }
+.page__content .creative-entry {
+  padding: 1rem 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 0;
+}
+.page__content .creative-entry h3 {
+  margin: 0;
+  font-size: 1.34rem;
+  line-height: 1.28;
+  text-wrap: pretty;
+}
+.page__content .creative-entry h3 a { color: var(--blue); text-decoration: none; }
+.page__content .creative-entry h3 a:hover,
+.page__content .creative-entry h3 a:focus-visible { text-decoration: underline; }
+.page__content .creative-entry p {
+  font-size: 1.1rem;
+  line-height: 1.48;
+  margin: .4rem 0 0;
+  text-wrap: pretty;
+}
+.page__content p.creative-entry__meta {
+  color: var(--muted);
+  font-size: .925rem;
+  line-height: 1.45;
+  margin: .32rem 0 0;
+}
+.page__content .verse-index {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .8rem 0;
+}
+.page__content .verse-index h3 { font-size: 1.2rem; }
+.page__content .verse-index p { flex: none; margin: 0; }
+.page__content audio { display: block; width: 100%; margin: 1rem 0 .65rem; }
+
+/* Long titles and bibliographic details */
+.entry-page .page__title {
+  font-size: clamp(1.75rem, 4vw, 2.15rem);
+  line-height: 1.2;
+  text-wrap: balance;
+  letter-spacing: -.02em;
+}
+.page__content .work-detail__meta { margin: 0 0 1.3rem; padding: .7rem 0; }
+.page__content .work-detail__field { margin: .24rem 0; }
+.page__content .work-detail__field dt,
+.page__content .work-detail__field dd {
+  margin: 0;
+  padding: 0;
+  font-size: .95rem;
+  line-height: 1.5;
+}
+.page__content .work-detail__field dt { flex-basis: 7rem; }
+.page__content .poem { line-height: 1.65; }
+@media (max-width: 35em) {
+  .page__content .verse-index { display: block; }
+  .page__content .verse-index p { margin-top: .18rem; }
+  .page__content .work-detail__field + .work-detail__field { margin-top: .65rem; }
+  .page__content .creative-entry h3 { font-size: 1.18rem; }
+  .page__content .creative-entry p:not(.creative-entry__meta) { font-size: 1.06rem; }
+}

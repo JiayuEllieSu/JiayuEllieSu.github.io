@@ -4,10 +4,8 @@ title: Writing
 permalink: /writing/
 description: Poetry, essays, creative prose, and reflections by Jiayu Ellie Su.
 classes: wide
-author_profile: true
+author_profile: false
 ---
-
-<p class="site-note">This page is still a work in progress and currently includes only a small selection of my writing. I'll be adding more poems, essays, and other pieces over time.</p>
 
 {% assign writing_items = site.writing | sort: "date" | reverse %}
 {% assign poetry = writing_items | where: "category", "poetry" %}
@@ -33,7 +31,7 @@ author_profile: true
 ## Poetry
 {% if poetry.size > 0 %}
 {% for entry in poetry %}
-<div class="creative-entry">
+<div class="creative-entry verse-index">
   <h3><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h3>
   {% if entry.display_date %}<p class="creative-entry__meta">{{ entry.display_date | escape }}</p>{% elsif entry.date %}<p class="creative-entry__meta">{{ entry.date | date: "%B %Y" }}</p>{% endif %}
 </div>
