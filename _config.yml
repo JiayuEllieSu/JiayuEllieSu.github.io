@@ -43,6 +43,9 @@ collections:
         music:
                 output: true
                 permalink: /music/:name/
+        vlog:
+                output: true
+                permalink: /vlog/:name/
 search: true
 
 defaults:
@@ -55,6 +58,14 @@ defaults:
          values:
                  comments: false
                  author_profile: false
+
+       - scope:
+                path: ""
+                type: vlog
+         values:
+                layout: single
+                classes: wide
+                author_profile: false
 
 author:
         name: "Jiayu Ellie Su"

@@ -12,10 +12,15 @@ author_profile: false
 {% assign music_items = site.music | sort: "date" | reverse %}
 {% assign compositions = music_items | where: "category", "composition" %}
 {% assign scores = music_items | where: "category", "sheet-music" %}
+{% assign recording = site.static_files | where: "path", "/assets/reflections.mp3" | first %}
+{% assign score = site.static_files | where: "path", "/assets/reflections.pdf" | first %}
 <div class="creative-entry" id="reflections">
   <h3>Reflections</h3>
-  <p class="creative-entry__meta">Piano</p>
-  <p>I finished this piece around July.</p>
+  <p class="creative-entry__meta">Piano · July 2026</p>
+  {% if recording %}
+  <audio controls preload="metadata" src="{{ recording.path | relative_url }}"></audio>
+  {% endif %}
+  <p>{% if score %}<a href="{{ score.path | relative_url }}">Score (PDF)</a>{% else %}Score forthcoming{% endif %} · {% if recording %}<a href="{{ recording.path | relative_url }}">Recording (MP3)</a>{% else %}Recording forthcoming{% endif %}</p>
 </div>
 
 {% for entry in compositions %}

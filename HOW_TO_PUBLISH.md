@@ -2,9 +2,17 @@
 
 Add pages to `_research/` (research), `_projects/` (projects, expository papers, and lectures), `_writing/` (writing), and `_music/` (music).
 
+## Vlog
+
+Copy `_vlog/template.md` to a new file such as `_vlog/first-post.md`. Change the title and date, replace the sample text with Markdown, and remove `published: false` when ready. An optional `description` appears on the index. Commit to main. Posts appear newest first. Even unpublished files in this public repository are visible on GitHub.
+
+## Reflections
+
+Upload the score as `assets/reflections.pdf` and the recording as `assets/reflections.mp3`. Each placeholder updates independently on the next build.
+
 ## Projects and lectures
 
-The `/projects/` page has two sections. Use `category: project` for software, computational investigations, and expository papers, or `category: lecture` for talks. Specify `kind:` to distinguish software projects from expository papers. For lectures, also set `setting:` where relevant.
+The `/projects/` page has three sections. Use `category: project` for software, computational investigations, and expository papers, or `category: lecture` for talks. Use `kind: "Expository paper"` for the Expositions section. For lectures, also set `setting:` where relevant.
 
 Keep each entry consistent: one-sentence `description:`, `materials:` stating what is included, `primary_label:` and `primary_url:` linking to the PDF, handout, or code. Optional secondary links use `secondary_label:` and `secondary_url:`. Use `display_date:` when a season is more accurate than a month.
 
