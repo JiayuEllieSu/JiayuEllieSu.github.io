@@ -1,0 +1,32 @@
+<div class="margin-column">
+  <nav id="site-nav" aria-label="Main" tabindex="-1">
+    <a class="gasket" href="{{ '/' | relative_url }}" aria-label="Jiayu Ellie Su, home">
+      <svg viewBox="0 0 130 114" fill="none" stroke="currentColor" stroke-width="1.1" aria-hidden="true">
+        <defs>
+          <path id="sg0" d="M0 6.9282 4 0 8 6.9282Z"/>
+          {% for i in (1..4) %}
+            {% assign prior = i | minus: 1 %}
+            {% assign step = '8,16,32,64' | split: ',' %}
+            {% assign dx = step[prior] | plus: 0 %}
+            <g id="sg{{ i }}">
+              <use href="#sg{{ prior }}" x="{{ dx | divided_by: 2 }}"/>
+              <use href="#sg{{ prior }}" y="{{ dx | times: 0.866025 }}"/>
+              <use href="#sg{{ prior }}" x="{{ dx }}" y="{{ dx | times: 0.866025 }}"/>
+            </g>
+          {% endfor %}
+        </defs>
+        <use href="#sg4" x="1" y="1"/>
+      </svg>
+    </a>
+    <div class="chapters">
+      {% for item in site.data.navigation.main %}
+        {% assign section = item.url | split: '/' | last | remove: '.html' %}
+        <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif page.collection == section %} aria-current="true"{% endif %}>{{ item.title | escape }}</a>
+      {% endfor %}
+    </div>
+    <div class="margin-tools">
+      <a href="https://github.com/JiayuEllieSu">GitHub</a>
+      {% if site.search %}<button class="search__toggle" type="button">Search</button>{% endif %}
+    </div>
+  </nav>
+</div>

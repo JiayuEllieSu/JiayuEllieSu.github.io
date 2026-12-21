@@ -8,101 +8,82 @@ search: false
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
-/* Restrained typography and text-led pages, with no external fonts. */
+/* Cool paper and blue ink */
 :root {
-  --plum-bg: #1b1624;
-  --plum-panel: #282130;
-  --plum-text: #f0eaf1;
-  --plum-muted: #c8bbcc;
-  --plum-accent: #d5b9dc;
-  --plum-border: #514458;
+  --paper: #f8fafc;
+  --ink: #1a2537;
+  --blue: #254f8c;
+  --muted: #51647b;
+  --rule: #d1dbe6;
+  --serif: Georgia, "Times New Roman", serif;
+  --display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
 }
-html, body, .initial-content, #main, .page, .archive {
-  background-color: var(--plum-bg);
-  color: var(--plum-text);
+html { font-size: 100%; background: var(--paper); }
+body {
+  display: block; background: var(--paper); color: var(--ink);
+  font: 1.23rem/1.58 var(--serif); margin: 0; padding: 0;
 }
-body { font-kerning: normal; }
-.masthead, .greedy-nav, .greedy-nav .hidden-links { background-color: var(--plum-bg); }
-.masthead { border-bottom: 1px solid var(--plum-border); }
-.greedy-nav .visible-links a, .greedy-nav .hidden-links a,
-.sidebar, .page__footer, .creative-entry__meta, .site-note,
-.work-entry__links, .work-detail__meta {
+.reading-layout {
+  display: grid; grid-template-columns: 12.5rem minmax(0,1fr);
+  column-gap: 7%; width: 89%; max-width: 60rem; margin: 0 auto;
+  padding: 4.6rem 0 2rem;
+}
+.margin-column { grid-column: 1; grid-row: 1 / 3; border-right: 1px solid var(--rule); }
+#site-nav { position: sticky; top: 2.5rem; font-size: 1.17rem; }
+.gasket { display: block; width: 5rem; margin: .25rem 0 2rem; color: var(--blue); }
+.gasket svg { display: block; width: 100%; }
+.chapters, .margin-tools { display: flex; flex-direction: column; align-items: flex-start; gap: .68rem; }
+.chapters a { color: var(--ink); text-decoration: none; }
+.chapters a[aria-current] { color: var(--blue); font-style: italic; }
+.margin-tools {
+  margin-top: 1.6rem; padding-top: 1rem; border-top: 1px solid var(--rule);
+  width: fit-content; font-size: 1.03rem; gap: .4rem;
+}
+.margin-tools a, .margin-tools .search__toggle {
+  text-decoration: none; color: var(--muted); font: inherit; padding: 0; margin: 0;
+  border: 0; background: transparent; cursor: pointer; height: auto; width: auto;
+}
+#site-nav a:hover, .margin-tools button:hover { text-decoration: underline; color: var(--blue); }
+.initial-content, .search-content, #footer { grid-column: 2; min-width: 0; }
+#main, #main > .page, #main > .archive, .page__inner-wrap, .search-content .search-content__inner-wrap {
+  float: none; margin: 0; padding: 0; width: 100%; max-width: none;
+}
+#main > .sidebar { display: none; }
+#footer {
+  position: static; margin: 3rem 0 0; padding: 1.3rem 0 0;
+  background: transparent; color: var(--muted); border-top: 1px solid var(--rule);
+}
+#footer footer { margin: 0; padding: 0; font: 1rem var(--serif); }
+.page__footer-copyright { font-size: .93rem; }
+.page__title, .page__content h2, .page__content h3, .archive__item-title {
+  font-family: var(--display); font-weight: 400; line-height: 1.18; color: var(--ink);
+}
+.page__title { font-size: 2.65rem; margin: 0 0 1.7rem; letter-spacing: -.035em; overflow-wrap: anywhere; }
+.page__title a, .page__title a:visited { color: inherit; text-decoration: none; }
+.home-page .page__title {
+  font-size: 3.45rem; display: flex; justify-content: space-between; align-items: center;
+}
+.home-page .page__title::after {
+  content: ""; width: 19%; height: 3.4rem;
+  background: url("../images/ellie-wave.svg") center / contain no-repeat;
+}
+.page__content { font-family: var(--serif); color: var(--ink); overflow-wrap: anywhere; }
+.page__content h2 { margin: 2.2rem 0 1rem; padding: 0; border: 0; font-size: 1.95rem; letter-spacing: -.02em; }
+.page__content h3 { font-size: 1.33rem; }
+.page__content p, .page__content li, .page__content dl { font-size: inherit; line-height: 1.58; }
+.page__content p, .home-page .page__content li { margin: 0 0 .95rem; }
+.home-page .page__content ul { list-style: none; padding: 0; }
+a, a:visited, .page__content a, .page__content a:visited {
+  color: var(--blue); text-decoration-color: #90abc9; text-underline-offset: .16em;
+  text-decoration-thickness: 1px;
+}
+a:hover, .page__content a:hover { color: #102f60; text-decoration-color: currentColor; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.page__content blockquote { border-left: 2px solid var(--rule); color: var(--muted); }
+.page__content pre, .page__content table, .katex-display { overflow-x: auto; }
+.page__content img, .page__content iframe { max-width: 100%; }
+.work-detail__meta, .creative-entry__meta, .work-entry__links, .site-note {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-}
-.greedy-nav .visible-links a { font-size: .89em; letter-spacing: .005em; }
-.site-title, .page__title, .page__content h2, .page__content h3,
-.author__name {
-  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-  font-weight: 400;
-}
-.site-title { letter-spacing: -.015em; }
-.page__title {
-  font-size: 2.05em;
-  line-height: 1.2;
-  letter-spacing: -.02em;
-  border-bottom: 0;
-  margin-bottom: .75em;
-}
-.page__content {
-  max-width: 47rem;
-  color: var(--plum-text);
-  font-family: Georgia, "Times New Roman", serif;
-  line-height: 1.73;
-}
-.page__content h2 {
-  margin-top: 2.1rem;
-  padding-bottom: .35rem;
-  border-bottom: 1px solid var(--plum-border);
-  font-size: 1.47em;
-  letter-spacing: -.01em;
-}
-.page__content h3 { font-size: 1.15em; line-height: 1.38; }
-.page__content p, .page__content li { line-height: 1.73; }
-.page__content li { margin-bottom: .18em; }
-.page__content code, .page__content pre {
-  font-family: SFMono-Regular, Consolas, "Liberation Mono", monospace;
-}
-.page__content pre { overflow-x: auto; }
-.page__content blockquote {
-  background: transparent;
-  border-left: 2px solid var(--plum-border);
-  color: var(--plum-muted);
-}
-.page__content table { background-color: transparent; }
-.page__footer {
-  background-color: var(--plum-bg);
-  color: var(--plum-muted);
-  border-top: 1px solid var(--plum-border);
-}
-.page__footer a { color: var(--plum-muted); }
-.sidebar, .page__inner-wrap { color: var(--plum-text); }
-.sidebar .author__bio { color: var(--plum-muted); font-size: .92em; }
-.sidebar .author__name a { color: var(--plum-text); }
-.author__urls-wrapper .btn {
-  background: transparent;
-  border: 1px solid var(--plum-border);
-  color: var(--plum-text);
-}
-a, .page__content a, .author__urls a { color: var(--plum-accent); }
-.page__content a {
-  text-underline-offset: .15em;
-  text-decoration-thickness: .055em;
-}
-a:hover, a:focus, .page__content a:hover, .page__content a:focus {
-  color: #eee0f1;
-}
-a:focus-visible, button:focus-visible {
-  outline: 2px solid var(--plum-accent);
-  outline-offset: 3px;
-}
-.masthead a, .greedy-nav a { color: var(--plum-text); }
-.masthead a:hover, .greedy-nav a:hover { color: var(--plum-accent); }
-hr, .page__title, input, textarea, select, pre, code, table {
-  border-color: var(--plum-border);
-}
-input, textarea, select, pre {
-  background-color: var(--plum-panel);
-  color: var(--plum-text);
 }
 /* Archives read as a list of work, not a collection of cards. */
 .creative-entry {
@@ -110,7 +91,7 @@ input, textarea, select, pre {
   padding: 1.1rem 0 1.2rem;
   background: transparent;
   border: 0;
-  border-bottom: 1px solid var(--plum-border);
+  border-bottom: 1px solid var(--rule);
   border-radius: 0;
   box-shadow: none;
 }
@@ -120,26 +101,26 @@ input, textarea, select, pre {
   line-height: 1.38;
 }
 .creative-entry h3 a {
-  color: var(--plum-text);
+  color: var(--ink);
   text-decoration: underline;
-  text-decoration-color: #837188;
+  text-decoration-color: #90abc9;
   text-decoration-thickness: .05em;
   text-underline-offset: .14em;
 }
 .creative-entry h3 a:hover, .creative-entry h3 a:focus {
-  color: var(--plum-accent);
+  color: var(--blue);
   text-decoration: underline;
   text-underline-offset: .13em;
 }
 .creative-entry p { margin: .4rem 0; }
 .creative-entry__meta, .creative-empty {
-  color: var(--plum-muted);
+  color: var(--muted);
   font-size: .81em;
   line-height: 1.5;
 }
 .creative-empty { padding: .6rem 0 1.1rem; }
 .site-note {
-  color: var(--plum-muted);
+  color: var(--muted);
   font-size: .88em;
   line-height: 1.6;
 }
@@ -162,8 +143,8 @@ input, textarea, select, pre {
   display: block;
   padding: .75rem 0;
   margin: 0 0 1.5rem;
-  border-top: 1px solid var(--plum-border);
-  border-bottom: 1px solid var(--plum-border);
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
 }
 .work-detail__field {
   display: flex;
@@ -173,7 +154,7 @@ input, textarea, select, pre {
 }
 .work-detail__field dt {
   flex: 0 0 6rem;
-  color: var(--plum-muted);
+  color: var(--muted);
   font-size: .82em;
   font-weight: 500;
 }
@@ -187,21 +168,19 @@ input, textarea, select, pre {
 }
 .page__content .poem { max-width: 38rem; line-height: 1.8; }
 .page__content audio { max-width: 100%; }
-/* Pages without a sidebar keep a centered reading column. */
-@media (min-width: 64em) {
-  #main > .page:first-child {
-    float: none;
-    width: 47rem;
-    max-width: 100%;
-    margin: 0 auto;
-    padding-right: 0;
-  }
-}
-@media (max-width: 600px) {
-  .page__title { font-size: 1.85em; }
-  .page__content { line-height: 1.65; }
-  .page__content h2 { margin-top: 1.7rem; }
-  .creative-entry { padding: .95rem 0 1rem; }
+
+@media (max-width: 50em), (max-height: 32em) {
+  .reading-layout { display: block; max-width: 42rem; padding-top: 1.5rem; }
+  .margin-column { border: 0; border-bottom: 1px solid var(--rule); margin-bottom: 1.8rem; }
+  #site-nav { position: relative; top: auto; font-size: 1rem; }
+  .gasket { width: 2.85rem; margin: 0 0 .8rem; }
+  .margin-tools { position: absolute; top: .3rem; right: 0; padding: 0; margin: 0; border: 0; }
+  .chapters, .margin-tools { flex-direction: row; flex-wrap: wrap; gap: .3rem .93rem; }
+  .chapters { padding-bottom: 1rem; }
+  body { font-size: 1.12rem; }
+  .page__title { font-size: 2rem; margin-bottom: 1.2rem; }
+  .home-page .page__title { font-size: clamp(1.8rem, 9.4vw, 2.75rem); }
+  .page__content h2 { font-size: 1.7rem; margin-top: 1.7rem; }
   .work-detail__field { display: block; }
   .work-detail__field dt { margin-bottom: .1rem; }
 }

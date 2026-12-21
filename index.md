@@ -2,7 +2,7 @@
 layout: single
 title: Jiayu Ellie Su
 description: About Jiayu Ellie Su.
-classes: wide
+classes: [wide, home-page]
 author_profile: false
 ---
 

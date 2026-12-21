@@ -49,12 +49,12 @@ defaults:
        - scope:
                 path: ""
          values:
-                author_profile: true
+                author_profile: false
        - scope:
                path: "_posts/"
          values:
                  comments: false
-                 author_profile: true
+                 author_profile: false
 
 author:
         name: "Jiayu Ellie Su"
@@ -72,7 +72,7 @@ kramdown:
         hard_wrap: true
 # Build settings
 remote_theme: mmistakes/minimal-mistakes@4.24.0
-minimal_mistakes_skin: dark
+minimal_mistakes_skin: default
 plugins:
   - jekyll-feed
   - jekyll-sitemap
