@@ -12,6 +12,7 @@
   <head>
     {% include head.html %}
     {% include head/custom.html %}
+    {% if site.search %}<link rel="stylesheet" href="{{ '/assets/css/search-results.css' | relative_url }}">{% endif %}
     {% if page.collection or page.url == '/writing/' or page.url == '/music/' or page.url == '/research.html' %}
       <link rel="stylesheet" href="{{ '/assets/css/collections.css' | relative_url }}">
     {% endif %}

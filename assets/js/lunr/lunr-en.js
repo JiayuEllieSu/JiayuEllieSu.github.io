@@ -42,6 +42,9 @@ $(document).ready(function() {
     resultdiv.prepend('<p class="results__found">'+result.length+' {{ site.data.ui-text[site.locale].results_found | default: "Result(s) found" }}</p>');
     for (var item in result) {
       var ref = result[item].ref;
+      var words = store[ref].excerpt.trim().split(/\s+/);
+      var summary = store[ref].summary || words.slice(0, 24).join(' ') + (words.length > 24 ? '…' : '');
+      var preview = $('<p>').text(summary).html();
       if(store[ref].teaser){
         var searchitem =
           '<div class="list__item">'+
@@ -52,7 +55,7 @@ $(document).ready(function() {
               '<div class="archive__item-teaser">'+
                 '<img src="'+store[ref].teaser+'" alt="">'+
               '</div>'+
-              '<p class="archive__item-excerpt" itemprop="description">'+store[ref].excerpt.split(" ").splice(0,20).join(" ")+'...</p>'+
+              '<p class="archive__item-excerpt" itemprop="description">'+preview+'</p>'+
             '</article>'+
           '</div>';
       }
@@ -63,7 +66,7 @@ $(document).ready(function() {
               '<h2 class="archive__item-title" itemprop="headline">'+
                 '<a href="'+store[ref].url+'" rel="permalink">'+store[ref].title+'</a>'+
               '</h2>'+
-              '<p class="archive__item-excerpt" itemprop="description">'+store[ref].excerpt.split(" ").splice(0,20).join(" ")+'...</p>'+
+              '<p class="archive__item-excerpt" itemprop="description">'+preview+'</p>'+
             '</article>'+
           '</div>';
       }

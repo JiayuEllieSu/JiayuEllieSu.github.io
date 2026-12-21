@@ -16,11 +16,12 @@ var store = [
       {%- endif -%}
       {
         "title": {{ doc.title | jsonify }},
+        "summary": {{ doc.description | default: "" | strip_html | normalize_whitespace | jsonify }},
         "excerpt":
           {%- if site.search_full_content == true -%}
             {{ doc.content | newline_to_br |
               replace:"<br />", " " |
-              replace:"</p>", " " |
+              replace:"</p>", " " | replace:"</dt>", " " | replace:"</dd>", " " |
               replace:"</h1>", " " |
               replace:"</h2>", " " |
               replace:"</h3>", " " |
@@ -31,7 +32,7 @@ var store = [
           {%- else -%}
             {{ doc.content | newline_to_br |
               replace:"<br />", " " |
-              replace:"</p>", " " |
+              replace:"</p>", " " | replace:"</dt>", " " | replace:"</dd>", " " |
               replace:"</h1>", " " |
               replace:"</h2>", " " |
               replace:"</h3>", " " |
@@ -58,7 +59,7 @@ var store = [
         {%- if site.search_full_content == true -%}
           {{ doc.content | newline_to_br |
             replace:"<br />", " " |
-            replace:"</p>", " " |
+            replace:"</p>", " " | replace:"</dt>", " " | replace:"</dd>", " " |
             replace:"</h1>", " " |
             replace:"</h2>", " " |
             replace:"</h3>", " " |
@@ -69,7 +70,7 @@ var store = [
         {%- else -%}
           {{ doc.content | newline_to_br |
             replace:"<br />", " " |
-            replace:"</p>", " " |
+            replace:"</p>", " " | replace:"</dt>", " " | replace:"</dd>", " " |
             replace:"</h1>", " " |
             replace:"</h2>", " " |
             replace:"</h3>", " " |
