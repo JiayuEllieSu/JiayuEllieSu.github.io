@@ -12,6 +12,9 @@
   <head>
     {% include head.html %}
     {% include head/custom.html %}
+    {% if page.url == '/projects/' %}
+      <link rel="stylesheet" href="{{ '/assets/css/work-index.css' | relative_url }}">
+    {% endif %}
     <meta name="google-site-verification" content="YIwti461_EhHim2ANY_4enF46Hv6GPrQKp5elHLmY5k" />
   </head>
 

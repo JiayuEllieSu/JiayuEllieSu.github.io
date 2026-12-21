@@ -1,0 +1,23 @@
+
+.work-jumps, .work-resources {
+  display: flex; flex-wrap: wrap; gap: .3rem 1.15rem;
+}
+.work-jumps { font-size: 1.08rem; }
+#projects, #lectures { scroll-margin-top: 1.5rem; }
+.work-row {
+  display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: 1rem;
+  border-top: 1px solid var(--rule); padding: 1.05rem 0;
+}
+.work-date, .work-resources {
+  font: .925rem/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--muted);
+}
+.work-date { padding-top: .18rem; }
+.work-row h3 { margin: 0; font-size: 1.33rem; line-height: 1.25; }
+.work-row h3 a { text-decoration: none; }
+.work-row h3 a:hover, .work-row h3 a:focus { text-decoration: underline; }
+.page__content .work-row p { margin: .3rem 0 .4rem; font-size: 1.09rem; line-height: 1.43; }
+@media (max-width: 39em) {
+  .work-row { display: block; }
+  .work-date { margin-bottom: .3rem; padding: 0; }
+}
