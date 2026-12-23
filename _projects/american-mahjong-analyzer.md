@@ -1,30 +1,32 @@
 ---
 layout: single
 title: "American Mahjong Analyzer"
-description: "A C++ analyzer for American Mahjong hands, card patterns, and rule-aware strategy."
+description: "A C++ program that ranks discards and counts the ways to complete an American Mahjong hand in one or two draws."
 date: 2026-10-29
 display_date: "Sep–Nov 2026"
 category: project
 kind: "Software project"
-materials: "C++ source code and planned card-matching, tile-counting, and strategy algorithms"
+materials: "C++ source code, browser interface, and mathematical exposition"
 primary_label: "View source code"
 primary_url: "https://github.com/JiayuEllieSu/mahjong-analyzer"
+secondary_label: "Read exposition (PDF)"
+secondary_url: "https://github.com/JiayuEllieSu/mahjong-analyzer/blob/main/docs/paper/Mahjong.pdf"
 classes: wide
 author_profile: true
 ---
 
 {% include work-meta.html %}
 
-**American Mahjong Analyzer** is a C++ project I started to explore game strategy through algorithms, combinatorics, and probability. The long-term goal is to evaluate a player's hand against winning combinations on an American Mahjong card and recommend moves based on the chances of completing a hand.
+I wrote **American Mahjong Analyzer** to compare possible discards. Given a list of winning patterns, the program counts how many tiles are missing from each one. It reserves natural tiles for singles and pairs before assigning jokers to larger groups.
 
-Unlike Mahjong variants with a fixed set of winning structures, American Mahjong uses a card of designated hands that changes by year. That makes card-pattern representation and rule-aware matching essential parts of the problem.
+With thirteen tiles, I can see which draws would bring me closer to a winning hand. With fourteen, I can compare discards. The two-draw option also accounts for the choice I get to make after seeing the first draw. It treats all unseen copies as equally likely and draws without replacement.
 
-## Planned algorithms
+**[View the project on GitHub](https://github.com/JiayuEllieSu/mahjong-analyzer)**
 
-1. **Card-based hand matching:** encode target patterns and measure how many tiles are needed to complete each one.
-2. **Joker-aware evaluation:** account for the restrictions on how jokers can substitute within a hand.
-3. **Discard recommendations:** compare legal discards based on their effect on promising target hands.
-4. **Tile probabilities:** use visible and unseen tile counts to estimate the likelihood of useful draws.
-5. **Simulation:** explore Monte Carlo methods for comparing strategies under uncertainty.
+## Exposition
 
-**[View the code on GitHub](https://github.com/JiayuEllieSu/mahjong-analyzer)**
+[Which Tile Should I Discard? Counting Completions in American Mahjong]({{ '/projects/mahjong-exposition/' | relative_url }})
+
+I work through a hand where the discard that lets me win on the next draw gives me fewer ways to win over two draws.
+
+[Read the exposition (PDF)](https://github.com/JiayuEllieSu/mahjong-analyzer/blob/main/docs/paper/Mahjong.pdf) · [LaTeX source](https://github.com/JiayuEllieSu/mahjong-analyzer/blob/main/docs/paper/Mahjong.tex) · [Example patterns](https://github.com/JiayuEllieSu/mahjong-analyzer/blob/main/docs/paper/card.txt) · [C++ source code](https://github.com/JiayuEllieSu/mahjong-analyzer/blob/main/hand_analyzer.hpp)
