@@ -2,13 +2,13 @@
 layout: single
 title: "Construction of the Real Numbers from the Rational Numbers"
 date: 2026-07-01
+display_date: "July 2026"
 description: "A construction of the real numbers using Dedekind cuts, including arithmetic, order, and completeness."
 category: project
 kind: "Expository paper"
 materials: "14-page mathematical exposition (PDF)"
 primary_label: "Read paper (PDF)"
 primary_url: "/assets/papers/construction-of-the-real-numbers.pdf"
-display_date: "Summer 2026"
 contributors_label: "Author"
 contributors: "Ellie Su"
 classes: wide

@@ -5,14 +5,14 @@ description: "I’m building a tool that uses the Buckingham Pi theorem to find 
 category: project
 kind: Software project
 date: 2026-12-19
-display_date: In progress
+display_date: "Dec 2026–present"
 primary_label: View on GitHub
 primary_url: https://github.com/JiayuEllieSu/dimensional
 classes: wide
 author_profile: false
 ---
 
-*In progress*
+{% include work-meta.html %}
 
 {{ page.description }}
 

@@ -1,8 +1,9 @@
 ---
 layout: single
 title: "American Mahjong Analyzer"
-description: "An in-progress C++ analyzer for American Mahjong hands, card patterns, and rule-aware strategy."
+description: "A C++ analyzer for American Mahjong hands, card patterns, and rule-aware strategy."
 date: 2026-10-29
+display_date: "Sep–Nov 2026"
 category: project
 kind: "Software project"
 materials: "C++ source code and planned card-matching, tile-counting, and strategy algorithms"
@@ -14,7 +15,7 @@ author_profile: true
 
 {% include work-meta.html %}
 
-**American Mahjong Analyzer** is a C++ project I'm building to explore game strategy through algorithms, combinatorics, and probability. The long-term goal is to evaluate a player's hand against winning combinations on an American Mahjong card and recommend moves based on the chances of completing a hand.
+**American Mahjong Analyzer** is a C++ project I started to explore game strategy through algorithms, combinatorics, and probability. The long-term goal is to evaluate a player's hand against winning combinations on an American Mahjong card and recommend moves based on the chances of completing a hand.
 
 Unlike Mahjong variants with a fixed set of winning structures, American Mahjong uses a card of designated hands that changes by year. That makes card-pattern representation and rule-aware matching essential parts of the problem.
 

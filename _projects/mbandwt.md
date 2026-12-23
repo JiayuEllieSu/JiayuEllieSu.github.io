@@ -3,6 +3,7 @@ layout: single
 title: "mbandwt: M-Band Transform Experiments"
 description: "A Python library for experimenting with M-band filter banks, multilevel signal transforms, and reconstruction."
 date: 2026-10-13
+display_date: "Mar–Oct 2026"
 category: project
 kind: "Software project"
 materials: "Python code, examples, numerical experiments, and a companion exposition"

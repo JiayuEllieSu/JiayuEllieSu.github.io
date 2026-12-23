@@ -5,7 +5,7 @@
 .work-jumps { font-size: 1.08rem; }
 #projects, #lectures { scroll-margin-top: 1.5rem; }
 .work-row {
-  display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: 1rem;
+  display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 1rem;
   border-top: 1px solid var(--rule); padding: 1.05rem 0;
 }
 .work-date, .work-resources {
