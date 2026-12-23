@@ -17,7 +17,7 @@ author_profile: true
 
 {% include work-meta.html %}
 
-**mbandwt** is a Python project I started while learning about wavelets and multirate signal processing. A typical discrete wavelet transform separates a signal into two channels at each level. I wanted to see how the same ideas work with \(M\) channels, and what it takes to reconstruct the original signal from the resulting coefficients.
+**mbandwt** is a Python project I started while learning about wavelets and multirate signal processing. A typical discrete wavelet transform separates a signal into two channels at each level. I wanted to see how the same ideas work with *M* channels, and what it takes to reconstruct the original signal from the resulting coefficients.
 
 The project began with a one-level orthogonal cosine *block* transform in NumPy. I later expanded it to experiment with overlapping finite impulse response (FIR) filter banks and multilevel M-band decomposition. The block transform remains as a simpler example; it is not itself an overlapping wavelet filter bank.
 
@@ -60,7 +60,7 @@ The example uses a three-channel lapped filter bank. Each level decomposes only 
 
 The main questions were how the number and design of filters affect the decomposition, how boundary handling changes coefficient lengths, and how to tell whether analysis followed by synthesis actually reconstructs the input. I also experimented with polyphase conditions for perfect reconstruction rather than relying only on a small numerical error in a single test signal.
 
-The library is an **experimental learning project**, not production signal-processing software. In particular, a custom filter bank is not guaranteed to have perfect reconstruction merely because it has \(M\) analysis and synthesis filters.
+The library is an **experimental learning project**, not production signal-processing software. In particular, a custom filter bank is not guaranteed to have perfect reconstruction merely because it has *M* analysis and synthesis filters.
 
 **[View the code on GitHub](https://github.com/JiayuEllieSu/mbandwt)**
 

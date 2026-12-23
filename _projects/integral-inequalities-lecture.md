@@ -21,4 +21,4 @@ In June 2026, I gave a Math Circle lecture on **integral inequalities**, focusin
 
 The lecture also introduced **Jensen's inequality** through convexity and **Chebyshev's integral inequality** for similarly ordered functions. The handout includes worked examples and ten practice problems ranging from foundational applications to olympiad-level challenges.
 
-**[Read the lecture handout (PDF, 7 pages)]({{ '/assets/papers/integral-inequalities-lecture-notes.pdf' | relative_url }})
+[Read the lecture handout (PDF, 7 pages)]({{ '/assets/papers/integral-inequalities-lecture-notes.pdf' | relative_url }})

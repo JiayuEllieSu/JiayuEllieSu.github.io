@@ -22,19 +22,16 @@ This project grew out of my fluid mechanics course at Phillips Academy. I wanted
 
 I model passive tracers with two linear shear maps,
 
-\[
-A=\begin{pmatrix}1&1\\0&1\end{pmatrix},
-\qquad
-B=\begin{pmatrix}1&0\\1&1\end{pmatrix}.
-\]
+- *A(x, y)* = (*x* + *y*, *y*)
+- *B(x, y)* = (*x*, *x* + *y*)
 
-Both have determinant one, so they preserve area. But their order matters: \(AB\ne BA\). I compare three repeated protocols: shearing in one direction, alternating shears, and shears of opposite sign. The particles are tracked on a periodic two-dimensional domain.
+Both have determinant one, so they preserve area. But their order matters: *AB* ≠ *BA*. I compare three repeated protocols: shearing in one direction, alternating shears, and shears of opposite sign. The particles are tracked on a periodic two-dimensional domain.
 
-The key distinction is that noncommutativity alone does not guarantee exponential stretching. For an area-preserving two-shear matrix with shear-strength product \(ab\), exponential growth occurs when \(|2+ab|>2\); the boundary and intermediate regimes have different behavior.
+The key distinction is that noncommutativity alone does not guarantee exponential stretching. For an area-preserving two-shear matrix with shear-strength product *ab*, exponential growth occurs when |2 + *ab*| > 2; the boundary and intermediate regimes have different behavior.
 
 ## Numerical experiments
 
-Using Python and NumPy, I compare maximum singular-value stretching, tracer trajectories, and the variance of particle counts across spatial bins. The alternating protocol has a largest Lyapunov exponent of approximately \(0.9624\) per cycle, compared with zero asymptotic exponential growth for the single-direction shear protocol.
+Using Python and NumPy, I compare maximum singular-value stretching, tracer trajectories, and the variance of particle counts across spatial bins. The alternating protocol has a largest Lyapunov exponent of approximately 0.9624 per cycle, compared with zero asymptotic exponential growth for the single-direction shear protocol.
 
 In the saved simulation, at cycle 10, the maximum stretch is approximately **15,127** for alternating shears and **20.05** for repeated single-direction shears. At cycle 6, the coarse count variances are **0.0665** (alternating), **8.7274** (single direction), and **19.3206** (opposite-sign shears), against a uniform-sampling reference of approximately **0.0639**.
 

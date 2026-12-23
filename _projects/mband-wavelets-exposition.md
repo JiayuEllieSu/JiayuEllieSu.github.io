@@ -18,7 +18,7 @@ author_profile: true
 
 {% include work-meta.html %}
 
-This exposition begins with the Haar transform and the idea of representing a signal in an orthogonal basis. It then develops the discrete wavelet transform through multiresolution analysis and extends the construction to \(M\)-band filter banks.
+This exposition begins with the Haar transform and the idea of representing a signal in an orthogonal basis. It then develops the discrete wavelet transform through multiresolution analysis and extends the construction to *M*-band filter banks.
 
 I discuss the roles of low-pass and detail filters, vanishing moments, and the algebraic conditions for perfect reconstruction. Polyphase matrices provide a way of expressing those conditions, and paraunitary factorizations give a constructive approach to filter design.
 

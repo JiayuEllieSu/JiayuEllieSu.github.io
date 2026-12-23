@@ -7,10 +7,10 @@ display_date: "Jan–Mar 2026"
 category: project
 kind: "Mathematical and computational project"
 materials: "Paper (PDF), source code, figures, and reproducibility scripts"
-primary_label: "Read paper (PDF)"
-primary_url: "https://github.com/JiayuEllieSu/circular-stop-optimization/blob/main/paper/Fixed_Budget_Stop_Design_on_Circular_Routes_Theory__Discrete_Benchmarks__and_Observational_Calibration.pdf"
-secondary_label: "View code"
-secondary_url: "https://github.com/JiayuEllieSu/circular-stop-optimization"
+primary_label: "View source code"
+primary_url: "https://github.com/JiayuEllieSu/circular-stop-optimization"
+secondary_label: "Read exposition (PDF)"
+secondary_url: "https://github.com/JiayuEllieSu/circular-stop-optimization/blob/main/paper/Fixed_Budget_Stop_Design_on_Circular_Routes_Theory__Discrete_Benchmarks__and_Observational_Calibration.pdf"
 classes: wide
 author_profile: true
 ---
@@ -34,8 +34,8 @@ Across 48 synthetic configurations and 720 training fits, the mean excess travel
 
 The separate observational analysis assesses travel-time prediction, **not** the effects of actually relocating bus stops. The stop-placement experiments use synthetic passenger demand and hypothetical constraints, so they are not a field validation of a proposed transit redesign.
 
-## Paper and code
+## Code and exposition
 
-**[Read the paper (PDF)](https://github.com/JiayuEllieSu/circular-stop-optimization/blob/main/paper/Fixed_Budget_Stop_Design_on_Circular_Routes_Theory__Discrete_Benchmarks__and_Observational_Calibration.pdf)**
+[View source code]({{ page.primary_url }}) · [Read exposition (PDF)]({{ page.secondary_url }})
 
-[View the GitHub repository](https://github.com/JiayuEllieSu/circular-stop-optimization) | [LaTeX manuscript](https://github.com/JiayuEllieSu/circular-stop-optimization/blob/main/paper/transit_final.tex) | [Figures and reproducibility scripts](https://github.com/JiayuEllieSu/circular-stop-optimization#readme)
+[LaTeX manuscript](https://github.com/JiayuEllieSu/circular-stop-optimization/blob/main/paper/transit_final.tex) | [Figures and reproducibility scripts](https://github.com/JiayuEllieSu/circular-stop-optimization#readme)

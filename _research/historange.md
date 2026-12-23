@@ -24,11 +24,9 @@ The framework separates **interaction detection** from **effective-range estimat
 
 One model component takes the form
 
-$$
--\nabla\cdot\bigl(A(x)\nabla u(x)\bigr) + \ell^{-2}u(x) = q(x),
-$$
+<p style="text-align:center">−∇ · (<i>A</i>(<i>x</i>) ∇<i>u</i>(<i>x</i>)) + ℓ<sup>−2</sup><i>u</i>(<i>x</i>) = <i>q</i>(<i>x</i>).</p>
 
-where $$A(x)$$ is the spatially varying anisotropic transport tensor, $$q(x)$$ is the ligand source field, and $$\ell$$ is the candidate signaling-length scale.
+where *A(x)* is the spatially varying anisotropic transport tensor, *q(x)* is the ligand source field, and ℓ is the candidate signaling-length scale.
 
 ## Why this interested me
 
