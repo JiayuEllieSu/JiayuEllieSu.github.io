@@ -23,14 +23,26 @@ author_profile: false
   <p>{% if score %}<a href="{{ score.path | relative_url }}">Score (PDF)</a>{% else %}Score forthcoming{% endif %} · {% if recording %}<a href="{{ recording.path | relative_url }}">Recording (MP3)</a>{% else %}Recording forthcoming{% endif %}</p>
 </div>
 
+{% assign recording = site.static_files | where: "path", "/assets/waltz-in-a-major.mp3" | first %}
+{% assign score = site.static_files | where: "path", "/assets/waltz-in-a-major.pdf" | first %}
 <div class="creative-entry" id="waltz-in-a-major">
   <h3>Waltz in A Major</h3>
-  <p class="creative-entry__meta">Composed in April 2026</p>
+  <p class="creative-entry__meta">Piano · April 2026</p>
+  {% if recording %}
+  <audio controls preload="metadata" src="{{ recording.path | relative_url }}"></audio>
+  {% endif %}
+  <p>{% if score %}<a href="{{ score.path | relative_url }}">Score (PDF)</a>{% else %}Score forthcoming{% endif %} · {% if recording %}<a href="{{ recording.path | relative_url }}">Recording (MP3)</a>{% else %}Recording forthcoming{% endif %}</p>
 </div>
 
+{% assign recording = site.static_files | where: "path", "/assets/momentum.mp3" | first %}
+{% assign score = site.static_files | where: "path", "/assets/momentum.pdf" | first %}
 <div class="creative-entry" id="momentum">
   <h3>Momentum</h3>
-  <p class="creative-entry__meta">Finished in December 2025</p>
+  <p class="creative-entry__meta">Piano · December 2025</p>
+  {% if recording %}
+  <audio controls preload="metadata" src="{{ recording.path | relative_url }}"></audio>
+  {% endif %}
+  <p>{% if score %}<a href="{{ score.path | relative_url }}">Score (PDF)</a>{% else %}Score forthcoming{% endif %} · {% if recording %}<a href="{{ recording.path | relative_url }}">Recording (MP3)</a>{% else %}Recording forthcoming{% endif %}</p>
 </div>
 
 {% for entry in compositions %}
