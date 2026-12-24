@@ -22,18 +22,22 @@ The sky has learned to hold its tongue.
 Not thunder—just a silver thumb
 pressed to the world's exhausted brow,
 a touch that asks for nothing now.
+
 The hedges drink without a sound.
 The garden sinks. On holy ground
 of window ledge and rusted nail,
 small signatures of water trail.
+
 One streak, then two—they choose their slope
 like memory learning how to cope.
 The eaves let fall their counted beads—
 each one a syllable that bleeds
+
 into the dirt, unnamed, unheard,
 more prayer than any spoken word.
 And somewhere in the house, a hand
 uncurls against the window's band
+
 of cool and quiet. Nothing's said.
 The rain just shines upon the dead
 and living both, and does not claim
