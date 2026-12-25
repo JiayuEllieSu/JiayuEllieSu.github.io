@@ -7,6 +7,8 @@ classes: wide
 author_profile: false
 ---
 
+I share a selection of my writing here, including pieces I may still revise. I save others for separate projects.
+
 {% assign writing_items = site.writing | sort: "date" | reverse %}
 {% assign poetry = writing_items | where: "category", "poetry" %}
 {% assign essays = writing_items | where: "category", "essay" %}

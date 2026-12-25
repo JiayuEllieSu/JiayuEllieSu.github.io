@@ -7,7 +7,10 @@ classes: wide
 author_profile: false
 ---
 
-## Compositions
+## Selected Compositions
+{: #compositions }
+
+I share some of my music here, including pieces I’m still working on. I save others for separate projects.
 
 <div class="creative-entry" id="string-quartet-in-f-major">
   <h3>String Quartet in F Major</h3>
