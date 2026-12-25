@@ -10,6 +10,8 @@ author_profile: true
 
 **Composer:** Jiayu Ellie Su
 
+**Instrumentation:** String quartet
+
 **Completed:** December 2025
 
 One of my first polished compositions.
@@ -19,4 +21,4 @@ One of my first polished compositions.
   Your browser does not support audio playback.
 </audio>
 
-[Listen or download the MP3]({{ '/String%20Quartet%20in%20D%20major%20by%20Jiayu%20Ellie%20Su.mp3' | relative_url }})
+[Recording (MP3)]({{ '/String%20Quartet%20in%20D%20major%20by%20Jiayu%20Ellie%20Su.mp3' | relative_url }})

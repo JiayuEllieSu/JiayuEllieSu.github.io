@@ -9,14 +9,9 @@ author_profile: false
 
 ## Compositions
 
-<div class="creative-entry" id="string-quartet-in-a-major">
-  <h3>String Quartet in A Major</h3>
-  <p class="creative-entry__meta">In progress</p>
-</div>
-
 <div class="creative-entry" id="string-quartet-in-f-major">
   <h3>String Quartet in F Major</h3>
-  <p class="creative-entry__meta">In progress</p>
+  <p class="creative-entry__meta">String quartet · In progress</p>
 </div>
 
 <div class="creative-entry" id="rainy-night">
@@ -64,14 +59,14 @@ author_profile: false
 {% for entry in compositions %}
 <div class="creative-entry">
   <h3><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h3>
-  {% if entry.date %}<p class="creative-entry__meta">{{ entry.date | date: "%B %Y" }}</p>{% endif %}
+  {% if entry.date %}<p class="creative-entry__meta">{% if entry.title == "String Quartet in D Major" %}String quartet · {% endif %}{{ entry.date | date: "%B %Y" }}</p>{% endif %}
   {% if entry.description %}<p>{{ entry.description | escape }}</p>{% endif %}
   {% if entry.title == "String Quartet in D Major" %}
   <audio controls preload="metadata" >
     <source src="{{ '/String%20Quartet%20in%20D%20major%20by%20Jiayu%20Ellie%20Su.mp3' | relative_url }}" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
-  <p><a href="{{ '/String%20Quartet%20in%20D%20major%20by%20Jiayu%20Ellie%20Su.mp3' | relative_url }}">Open the MP3</a></p>
+  <p><a href="{{ '/String%20Quartet%20in%20D%20major%20by%20Jiayu%20Ellie%20Su.mp3' | relative_url }}">Recording (MP3)</a></p>
   {% endif %}
 </div>
 {% endfor %}
