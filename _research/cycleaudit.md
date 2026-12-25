@@ -3,12 +3,11 @@ layout: single
 title: "CycleAudit: Directional Information Loss and Calibration in Wavelet-Augmented Time-Series Inference"
 description: "I study how counting the same observations twice can make time-series estimates look more precise than they are. I derive bounds on information loss and test uncertainty estimates in simulations."
 date: 2026-10-30
-status: "Jiayu Ellie Su · Working paper · 2026"
+status: "Working paper · 2026"
 classes: wide
 author_profile: true
 ---
 
-**Jiayu Ellie Su**  
 *Working paper · 2026*
 
 ## From business cycles to wavelets
