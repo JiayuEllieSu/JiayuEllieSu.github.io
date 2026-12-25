@@ -3,7 +3,7 @@ layout: single
 title: "Wavelet-Based Analysis of the Genetic Architecture of Alzheimer's Disease with a Tensor Regression Model"
 description: "An exploration of wavelet-based methods and tensor regression for studying high-dimensional genetic data associated with Alzheimer's disease."
 date: 2024-12-01
-status: "2024 research project · Joint Mathematics Meetings (JMM) 2025 poster"
+status: "Joint Mathematics Meetings (JMM) 2025 poster"
 author_profile: true
 ---
 
