@@ -17,4 +17,3 @@ This website is a place to keep some of that work in one place. Some of it is fi
 - [HistoRange]({{ '/research/historange/' | relative_url }}), a computational biology research project about tissue structure and cell-cell signaling.
 - [From Fourier Analysis to M-Band Wavelets]({{ '/projects/mband-wavelets-exposition/' | relative_url }}), a mathematical exposition that grew out of my interest in signal processing.
 - [Blue to Blue]({{ '/writing/blue-to-blue/' | relative_url }}), a manuscript of philosophical essays and poems on death, identity, and what it means to continue.
-- [Dogears](https://github.com/JiayuEllieSu/dogears), my bookshelf, a map of the math and physics I want to learn, and notes from the margins.
