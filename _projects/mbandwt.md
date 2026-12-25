@@ -37,6 +37,14 @@ I wrote a companion exposition, *From Fourier Analysis to M-Band Wavelets: Multi
 **[Read the exposition (PDF)](https://github.com/JiayuEllieSu/mbandwt/blob/main/docs/paper/mband_wavelets.pdf)**  
 [LaTeX source](https://github.com/JiayuEllieSu/mbandwt/blob/main/docs/paper/mband_wavelets.tex) | [Reproduce the figures](https://github.com/JiayuEllieSu/mbandwt/blob/main/docs/paper/generate_figures.py)
 
+## Installation
+
+With Python 3.9 or newer, install [version 0.1.0](https://github.com/JiayuEllieSu/mbandwt/releases/tag/v0.1.0) from GitHub. Pip installs NumPy and SciPy automatically.
+
+```bash
+python -m pip install https://github.com/JiayuEllieSu/mbandwt/releases/download/v0.1.0/mbandwt-0.1.0-py3-none-any.whl
+```
+
 ## Example: three bands, four levels
 
 ```python
@@ -65,3 +73,10 @@ The library is an **experimental learning project**, not production signal-proce
 **[View the code on GitHub](https://github.com/JiayuEllieSu/mbandwt)**
 
 The repository includes [installation instructions and examples](https://github.com/JiayuEllieSu/mbandwt#readme), [multilevel analysis code](https://github.com/JiayuEllieSu/mbandwt/blob/main/examples/multilevel_analysis.py), and [mathematical conventions](https://github.com/JiayuEllieSu/mbandwt/blob/main/docs/conventions.md).
+
+
+## Citing the software
+
+Su, Jiayu Ellie (2026). *[mbandwt: M-Band Discrete Wavelet Transforms and Perfect-Reconstruction Filter Banks in Python](https://github.com/JiayuEllieSu/mbandwt/releases/tag/v0.1.0)* (version 0.1.0). GitHub.
+
+[Download the citation file](https://github.com/JiayuEllieSu/mbandwt/raw/main/CITATION.cff)
