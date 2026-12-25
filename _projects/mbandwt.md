@@ -39,10 +39,10 @@ I wrote a companion exposition, *From Fourier Analysis to M-Band Wavelets: Multi
 
 ## Installation
 
-With Python 3.9 or newer, install [version 0.1.0](https://github.com/JiayuEllieSu/mbandwt/releases/tag/v0.1.0) from GitHub. Pip installs NumPy and SciPy automatically.
+With Python 3.9 or newer, install [version 0.1.1](https://github.com/JiayuEllieSu/mbandwt/releases/tag/v0.1.1) from GitHub. Pip installs NumPy and SciPy automatically.
 
 ```bash
-python -m pip install https://github.com/JiayuEllieSu/mbandwt/releases/download/v0.1.0/mbandwt-0.1.0-py3-none-any.whl
+python -m pip install https://github.com/JiayuEllieSu/mbandwt/releases/download/v0.1.1/mbandwt-0.1.1-py3-none-any.whl
 ```
 
 ## Example: three bands, four levels
@@ -77,6 +77,6 @@ The repository includes [installation instructions and examples](https://github.
 
 ## Citing the software
 
-Su, Jiayu Ellie (2026). *[mbandwt: M-Band Discrete Wavelet Transforms and Perfect-Reconstruction Filter Banks in Python](https://github.com/JiayuEllieSu/mbandwt/releases/tag/v0.1.0)* (version 0.1.0). GitHub.
+Su, Jiayu Ellie (2026). *[mbandwt: M-Band Discrete Wavelet Transforms and Perfect-Reconstruction Filter Banks in Python](https://github.com/JiayuEllieSu/mbandwt/releases/tag/v0.1.1)* (version 0.1.1). Zenodo. [10.5281/zenodo.25617503](https://doi.org/10.5281/zenodo.25617503)
 
 [Download the citation file](https://github.com/JiayuEllieSu/mbandwt/raw/main/CITATION.cff)
