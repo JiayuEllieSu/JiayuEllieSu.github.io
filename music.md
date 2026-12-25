@@ -61,6 +61,14 @@ author_profile: false
 </div>
 {% endfor %}
 
+<div class="creative-entry" id="chello-in-f">
+  <h3>Chello in F</h3>
+  <p class="creative-entry__meta">Two cellos and piano · April 2025</p>
+  <p>This was my first official composition.</p>
+  <audio controls preload="metadata" src="{{ '/assets/chello-in-f.mp3' | relative_url }}"></audio>
+  <p><a href="{{ '/assets/chello-in-f.mp3' | relative_url }}">Recording (MP3)</a></p>
+</div>
+
 {% if scores.size > 0 %}
 ## Sheet Music
 {% for entry in scores %}
