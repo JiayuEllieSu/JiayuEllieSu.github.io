@@ -20,7 +20,7 @@ author_profile: false
   {% if recording %}
   <audio controls preload="metadata" src="{{ recording.path | relative_url }}"></audio>
   {% endif %}
-  <p>{% if score %}<a href="{{ score.path | relative_url }}">Score (PDF)</a>{% else %}Score forthcoming{% endif %} · {% if recording %}<a href="{{ recording.path | relative_url }}">Recording (MP3)</a>{% else %}Recording forthcoming{% endif %}</p>
+  <p>{% if score %}<a href="{{ score.path | relative_url }}">Score (PDF)</a> · {% endif %}{% if recording %}<a href="{{ recording.path | relative_url }}">Recording (MP3)</a>{% else %}Recording forthcoming{% endif %}</p>
 </div>
 
 {% assign recording = site.static_files | where: "path", "/assets/waltzing-about.mp3" | first %}
@@ -31,7 +31,7 @@ author_profile: false
   {% if recording %}
   <audio controls preload="metadata" src="{{ recording.path | relative_url }}"></audio>
   {% endif %}
-  <p>{% if score %}<a href="{{ score.path | relative_url }}">Score (PDF)</a>{% else %}Score forthcoming{% endif %} · {% if recording %}<a href="{{ recording.path | relative_url }}">Recording (MP3)</a>{% else %}Recording forthcoming{% endif %}</p>
+  <p>{% if score %}<a href="{{ score.path | relative_url }}">Score (PDF)</a> · {% endif %}{% if recording %}<a href="{{ recording.path | relative_url }}">Recording (MP3)</a>{% else %}Recording forthcoming{% endif %}</p>
 </div>
 
 {% assign recording = site.static_files | where: "path", "/assets/momentum.mp3" | first %}
@@ -42,7 +42,7 @@ author_profile: false
   {% if recording %}
   <audio controls preload="metadata" src="{{ recording.path | relative_url }}"></audio>
   {% endif %}
-  <p>{% if score %}<a href="{{ score.path | relative_url }}">Score (PDF)</a>{% else %}Score forthcoming{% endif %} · {% if recording %}<a href="{{ recording.path | relative_url }}">Recording (MP3)</a>{% else %}Recording forthcoming{% endif %}</p>
+  <p>{% if score %}<a href="{{ score.path | relative_url }}">Score (PDF)</a> · {% endif %}{% if recording %}<a href="{{ recording.path | relative_url }}">Recording (MP3)</a>{% else %}Recording forthcoming{% endif %}</p>
 </div>
 
 {% for entry in compositions %}
