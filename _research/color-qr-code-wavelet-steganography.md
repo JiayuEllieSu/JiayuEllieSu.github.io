@@ -3,7 +3,7 @@ layout: single
 title: "Enhancing Data Capacity in Color QR Codes with Wavelet-Based Steganography and Denoise Algorithms"
 description: "A study of combining color QR encoding, wavelet-based information embedding, and denoising techniques to explore higher-capacity QR codes."
 date: 2023-12-01
-status: "2023 research project · Joint Mathematics Meetings (JMM) 2024 poster"
+status: "Joint Mathematics Meetings (JMM) 2024 poster"
 author_profile: true
 ---
 
