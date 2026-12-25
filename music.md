@@ -39,6 +39,7 @@ author_profile: false
 <div class="creative-entry" id="momentum">
   <h3>Momentum</h3>
   <p class="creative-entry__meta">Piano · December 2025</p>
+  <p>I was playing around with composing in different modes when I wrote this piece.</p>
   {% if recording %}
   <audio controls preload="metadata" src="{{ recording.path | relative_url }}"></audio>
   {% endif %}
