@@ -9,6 +9,21 @@ author_profile: false
 
 ## Compositions
 
+<div class="creative-entry" id="string-quartet-in-a-major">
+  <h3>String Quartet in A Major</h3>
+  <p class="creative-entry__meta">In progress</p>
+</div>
+
+<div class="creative-entry" id="string-quartet-in-f-major">
+  <h3>String Quartet in F Major</h3>
+  <p class="creative-entry__meta">In progress</p>
+</div>
+
+<div class="creative-entry" id="rainy-night">
+  <h3>Rainy Night</h3>
+  <p class="creative-entry__meta">Piano · In progress</p>
+</div>
+
 {% assign music_items = site.music | sort: "date" | reverse %}
 {% assign compositions = music_items | where: "category", "composition" %}
 {% assign scores = music_items | where: "category", "sheet-music" %}
