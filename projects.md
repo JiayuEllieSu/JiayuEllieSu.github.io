@@ -1,8 +1,8 @@
 ---
 layout: single
-title: Projects, Expositions & Lectures
+title: Projects, Expositions, Talks & Lectures
 permalink: /projects/
-description: Independent projects, expository papers, and lectures by Jiayu Ellie Su.
+description: Independent projects, expository papers, talks, and lectures by Jiayu Ellie Su.
 classes: wide
 author_profile: false
 ---
@@ -16,7 +16,7 @@ author_profile: false
 <nav class="work-jumps" aria-label="On this page">
   <a href="#projects">Projects ({{ projects.size }})</a>
   <a href="#expositions">Expositions ({{ expositions.size }})</a>
-  <a href="#lectures">Lectures ({{ lectures.size }})</a>
+  <a href="#lectures">Talks &amp; Lectures ({{ lectures.size }})</a>
 </nav>
 
 ## Projects
@@ -31,7 +31,8 @@ author_profile: false
 {% include work-row.html entry=entry %}
 {% endfor %}
 
-## Lectures
+## Talks & Lectures
+{: #lectures }
 
 {% for entry in lectures %}
 {% include work-row.html entry=entry %}

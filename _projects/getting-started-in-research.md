@@ -3,7 +3,7 @@ layout: single
 title: "Getting Started in Research: A High School Student’s Perspective"
 date: 2027-01-01
 last_modified_at: 2026-12-25
-display_date: "January 2027"
+display_date: "Upcoming · January 2027"
 description: "How I got started in research in high school, from studying how cells communicate to exploring how waves spread through fractals."
 category: lecture
 kind: "Talk"
