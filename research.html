@@ -8,12 +8,22 @@ author_profile: false
 
 {% assign entries = site.research | sort: "date" | reverse %}
 {% if entries.size > 0 %}
+{% assign sections = "Completed Research|Work in Progress" | split: "|" %}
+{% for section in sections %}
+<h2>{{ section }}</h2>
 {% for entry in entries %}
+{% assign status = entry.status | downcase %}
+{% assign group = "Work in Progress" %}
+{% if status contains "poster" or status contains "published" or status contains "completed" or entry.slug == "historange" %}
+  {% assign group = "Completed Research" %}
+{% endif %}
+{% if group != section %}{% continue %}{% endif %}
 <article class="creative-entry">
 <h3><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h3>
 {% if entry.status %}<p class="creative-entry__meta">{{ entry.status | escape }}</p>{% endif %}
 {% if entry.description %}<p>{{ entry.description | escape }}</p>{% endif %}
 </article>
+{% endfor %}
 {% endfor %}
 {% else %}
 <p class="creative-empty">Research entries will appear here.</p>
