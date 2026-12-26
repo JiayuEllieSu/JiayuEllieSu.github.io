@@ -17,7 +17,6 @@ I share a selection of my writing here, including pieces I may still revise. I s
 
 {% assign books = writing_items | where: "category", "book" %}
 
-{% if books.size > 0 %}
 ## Selected Book Manuscripts
 {: #book-manuscript }
 
@@ -29,7 +28,12 @@ I share a selection of my writing here, including pieces I may still revise. I s
   <p><a href="{{ entry.manuscript_pdf | relative_url }}">Read the manuscript (PDF, 84 pages)</a></p>
 </article>
 {% endfor %}
-{% endif %}
+
+<article class="creative-entry creative-entry--book" id="what-becomes-of-yesterday">
+  <h3>What Becomes of Yesterday</h3>
+  <p class="creative-entry__meta">Book in progress</p>
+  <p>How much of an ordinary day could I reconstruct a year later? In essays and poems, I follow the physical traces of a single day, from the warmth of an empty chair to the fading sound of a piano note.</p>
+</article>
 
 ## Ongoing Projects
 {: #ongoing-projects }
