@@ -8,9 +8,9 @@ category: project
 kind: "Data science project in R"
 setting: "Stanford Pre-Collegiate Summer Institutes"
 primary_label: "View R code"
-primary_url: "https://github.com/JiayuEllieSu/nyc-heat-sensor-placement"
+primary_url: "https://github.com/superposedly/nyc-heat-sensor-placement"
 secondary_label: "Results"
-secondary_url: "https://github.com/JiayuEllieSu/nyc-heat-sensor-placement/tree/main/results"
+secondary_url: "https://github.com/superposedly/nyc-heat-sensor-placement/tree/main/results"
 classes: wide
 author_profile: false
 ---
@@ -31,4 +31,4 @@ I tested each placement using summer 2019 observations at 93 other locations. I 
 
 Compared with the original network, adding the East New York sensor caught 55 more hot days across the 93 locations, at the cost of 275 more false alarms. The Bronx sensor cut false alarms by 65 but missed 63 more hot days.
 
-[View the R code and data on GitHub](https://github.com/JiayuEllieSu/nyc-heat-sensor-placement) · [See the results at different thresholds](https://github.com/JiayuEllieSu/nyc-heat-sensor-placement/blob/main/results/event_metrics.csv)
+[View the R code and data on GitHub](https://github.com/superposedly/nyc-heat-sensor-placement) · [See the results at different thresholds](https://github.com/superposedly/nyc-heat-sensor-placement/blob/main/results/event_metrics.csv)

@@ -1,6 +1,6 @@
 # Personal website
 
-[jiayuelliesu.github.io](https://jiayuelliesu.github.io)
+[superposedly.github.io](https://superposedly.github.io)
 
 Built with Jekyll and Minimal Mistakes 4.24.0. I use this site to keep my research, projects, writing, and music in one place.
 

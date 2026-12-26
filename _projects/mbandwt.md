@@ -8,9 +8,9 @@ category: project
 kind: "Software project"
 materials: "Python code, examples, numerical experiments, and a companion exposition"
 primary_label: "View source code"
-primary_url: "https://github.com/JiayuEllieSu/mbandwt"
+primary_url: "https://github.com/superposedly/mbandwt"
 secondary_label: "Read exposition (PDF)"
-secondary_url: "https://github.com/JiayuEllieSu/mbandwt/blob/main/docs/paper/mband_wavelets.pdf"
+secondary_url: "https://github.com/superposedly/mbandwt/blob/main/docs/paper/mband_wavelets.pdf"
 classes: wide
 author_profile: true
 ---
@@ -34,15 +34,15 @@ The project began with a one-level orthogonal cosine *block* transform in NumPy.
 
 I wrote a companion exposition, *From Fourier Analysis to M-Band Wavelets: Multiresolution and Perfect-Reconstruction Filter Banks* (October 2026). It develops the Haar and Daubechies transforms from orthogonal decompositions, extends the discussion to general M-band FIR filter banks, and examines vanishing moments, polyphase matrices, and perfect reconstruction. The final sections explain how these ideas appear in `mbandwt`, with numerical illustrations of frequency responses and multilevel signal decomposition.
 
-**[Read the exposition (PDF)](https://github.com/JiayuEllieSu/mbandwt/blob/main/docs/paper/mband_wavelets.pdf)**  
-[LaTeX source](https://github.com/JiayuEllieSu/mbandwt/blob/main/docs/paper/mband_wavelets.tex) | [Reproduce the figures](https://github.com/JiayuEllieSu/mbandwt/blob/main/docs/paper/generate_figures.py)
+**[Read the exposition (PDF)](https://github.com/superposedly/mbandwt/blob/main/docs/paper/mband_wavelets.pdf)**  
+[LaTeX source](https://github.com/superposedly/mbandwt/blob/main/docs/paper/mband_wavelets.tex) | [Reproduce the figures](https://github.com/superposedly/mbandwt/blob/main/docs/paper/generate_figures.py)
 
 ## Installation
 
-With Python 3.9 or newer, install [version 0.1.1](https://github.com/JiayuEllieSu/mbandwt/releases/tag/v0.1.1) from GitHub. Pip installs NumPy and SciPy automatically.
+With Python 3.9 or newer, install [version 0.1.1](https://github.com/superposedly/mbandwt/releases/tag/v0.1.1) from GitHub. Pip installs NumPy and SciPy automatically.
 
 ```bash
-python -m pip install https://github.com/JiayuEllieSu/mbandwt/releases/download/v0.1.1/mbandwt-0.1.1-py3-none-any.whl
+python -m pip install https://github.com/superposedly/mbandwt/releases/download/v0.1.1/mbandwt-0.1.1-py3-none-any.whl
 ```
 
 ## Example: three bands, four levels
@@ -70,13 +70,13 @@ The main questions were how the number and design of filters affect the decompos
 
 The library is an **experimental learning project**, not production signal-processing software. In particular, a custom filter bank is not guaranteed to have perfect reconstruction merely because it has *M* analysis and synthesis filters.
 
-**[View the code on GitHub](https://github.com/JiayuEllieSu/mbandwt)**
+**[View the code on GitHub](https://github.com/superposedly/mbandwt)**
 
-The repository includes [installation instructions and examples](https://github.com/JiayuEllieSu/mbandwt#readme), [multilevel analysis code](https://github.com/JiayuEllieSu/mbandwt/blob/main/examples/multilevel_analysis.py), and [mathematical conventions](https://github.com/JiayuEllieSu/mbandwt/blob/main/docs/conventions.md).
+The repository includes [installation instructions and examples](https://github.com/superposedly/mbandwt#readme), [multilevel analysis code](https://github.com/superposedly/mbandwt/blob/main/examples/multilevel_analysis.py), and [mathematical conventions](https://github.com/superposedly/mbandwt/blob/main/docs/conventions.md).
 
 
 ## Citing the software
 
-Su, Jiayu Ellie (2026). *[mbandwt: M-Band Discrete Wavelet Transforms and Perfect-Reconstruction Filter Banks in Python](https://github.com/JiayuEllieSu/mbandwt/releases/tag/v0.1.1)* (version 0.1.1). Zenodo. [10.5281/zenodo.25617503](https://doi.org/10.5281/zenodo.25617503)
+Su, Jiayu Ellie (2026). *[mbandwt: M-Band Discrete Wavelet Transforms and Perfect-Reconstruction Filter Banks in Python](https://github.com/superposedly/mbandwt/releases/tag/v0.1.1)* (version 0.1.1). Zenodo. [10.5281/zenodo.25617503](https://doi.org/10.5281/zenodo.25617503)
 
-[Download the citation file](https://github.com/JiayuEllieSu/mbandwt/raw/main/CITATION.cff)
+[Download the citation file](https://github.com/superposedly/mbandwt/raw/main/CITATION.cff)

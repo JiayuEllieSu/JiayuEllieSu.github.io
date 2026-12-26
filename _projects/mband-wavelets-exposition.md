@@ -7,9 +7,9 @@ category: project
 kind: "Expository paper"
 materials: "12-page paper (PDF), LaTeX source, and numerical illustrations"
 primary_label: "Read paper (PDF)"
-primary_url: "https://github.com/JiayuEllieSu/mbandwt/blob/main/docs/paper/mband_wavelets.pdf"
+primary_url: "https://github.com/superposedly/mbandwt/blob/main/docs/paper/mband_wavelets.pdf"
 secondary_label: "LaTeX source"
-secondary_url: "https://github.com/JiayuEllieSu/mbandwt/blob/main/docs/paper/mband_wavelets.tex"
+secondary_url: "https://github.com/superposedly/mbandwt/blob/main/docs/paper/mband_wavelets.tex"
 contributors_label: "Author"
 contributors: "Ellie Su"
 classes: wide
@@ -24,6 +24,6 @@ I discuss the roles of low-pass and detail filters, vanishing moments, and the a
 
 The final sections connect the mathematical theory with my Python project, [`mbandwt`]({{ '/projects/mbandwt/' | relative_url }}), and include numerical illustrations of filter frequency responses and multilevel decomposition.
 
-**[Read the exposition (PDF)](https://github.com/JiayuEllieSu/mbandwt/blob/main/docs/paper/mband_wavelets.pdf)**
+**[Read the exposition (PDF)](https://github.com/superposedly/mbandwt/blob/main/docs/paper/mband_wavelets.pdf)**
 
-[LaTeX source](https://github.com/JiayuEllieSu/mbandwt/blob/main/docs/paper/mband_wavelets.tex) | [Python package](https://github.com/JiayuEllieSu/mbandwt)
+[LaTeX source](https://github.com/superposedly/mbandwt/blob/main/docs/paper/mband_wavelets.tex) | [Python package](https://github.com/superposedly/mbandwt)

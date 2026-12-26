@@ -8,9 +8,9 @@ category: project
 kind: "Software project"
 materials: "C++ source code, browser interface, and mathematical exposition"
 primary_label: "View source code"
-primary_url: "https://github.com/JiayuEllieSu/mahjong-analyzer"
+primary_url: "https://github.com/superposedly/mahjong-analyzer"
 secondary_label: "Read exposition (PDF)"
-secondary_url: "https://github.com/JiayuEllieSu/mahjong-analyzer/blob/main/docs/paper/Mahjong.pdf"
+secondary_url: "https://github.com/superposedly/mahjong-analyzer/blob/main/docs/paper/Mahjong.pdf"
 classes: wide
 author_profile: true
 ---
@@ -21,7 +21,7 @@ I wrote **American Mahjong Analyzer** to compare possible discards. Given a list
 
 With thirteen tiles, I can see which draws would bring me closer to a winning hand. With fourteen, I can compare discards. The two-draw option also accounts for the choice I get to make after seeing the first draw. It treats all unseen copies as equally likely and draws without replacement.
 
-**[View the project on GitHub](https://github.com/JiayuEllieSu/mahjong-analyzer)**
+**[View the project on GitHub](https://github.com/superposedly/mahjong-analyzer)**
 
 ## Exposition
 
@@ -29,4 +29,4 @@ With thirteen tiles, I can see which draws would bring me closer to a winning ha
 
 I work through a hand where the discard that lets me win on the next draw gives me fewer ways to win over two draws.
 
-[Read the exposition (PDF)](https://github.com/JiayuEllieSu/mahjong-analyzer/blob/main/docs/paper/Mahjong.pdf) · [LaTeX source](https://github.com/JiayuEllieSu/mahjong-analyzer/blob/main/docs/paper/Mahjong.tex) · [Example patterns](https://github.com/JiayuEllieSu/mahjong-analyzer/blob/main/docs/paper/card.txt) · [C++ source code](https://github.com/JiayuEllieSu/mahjong-analyzer/blob/main/hand_analyzer.hpp)
+[Read the exposition (PDF)](https://github.com/superposedly/mahjong-analyzer/blob/main/docs/paper/Mahjong.pdf) · [LaTeX source](https://github.com/superposedly/mahjong-analyzer/blob/main/docs/paper/Mahjong.tex) · [Example patterns](https://github.com/superposedly/mahjong-analyzer/blob/main/docs/paper/card.txt) · [C++ source code](https://github.com/superposedly/mahjong-analyzer/blob/main/hand_analyzer.hpp)

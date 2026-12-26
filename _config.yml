@@ -21,9 +21,9 @@
 title: Jiayu Ellie Su
 description: Personal website of Jiayu Ellie Su.
 baseurl: "" # root-domain GitHub Pages site; keep empty to avoid double slashes
-url: "https://jiayuelliesu.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-github_username: JiayuEllieSu
-repository: "JiayuEllieSu/JiayuEllieSu.github.io"
+url: "https://superposedly.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+github_username: superposedly
+repository: "superposedly/superposedly.github.io"
 
 comments:
         provider: false
@@ -73,7 +73,7 @@ author:
         links:
                 - label: "GitHub"
                   icon: "fab fa-fw fa-github"
-                  url: "https://github.com/JiayuEllieSu"
+                  url: "https://github.com/superposedly"
                 - label: "ORCID"
                   icon: "fab fa-fw fa-orcid"
                   url: "https://orcid.org/0009-0006-8767-069X"

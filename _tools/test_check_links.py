@@ -25,7 +25,7 @@ class LinkTests(unittest.TestCase):
           <a href='/assets/a%20b.pdf?download=1'>PDF</a>
           <audio><source src='/assets/song.mp3'></audio>
           <script src='/assets/site.js'></script>
-          <a href='https://jiayuelliesu.github.io/projects/'>Same site</a>
+          <a href='https://superposedly.github.io/projects/'>Same site</a>
           <a href='mailto:example@example.com'>Email</a>
         """)
         self.write("projects/index.html", "<h2 id='math'>Math</h2><a href='../'>Home</a>")

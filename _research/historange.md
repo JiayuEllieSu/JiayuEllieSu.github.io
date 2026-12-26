@@ -34,7 +34,7 @@ Biological tissue is not a homogeneous medium. Cells, fibers, boundaries, and mo
 
 The implementation includes Python modules for histology processing, mesh construction, finite-element transport, spatial inference, range estimation, and synthetic validation experiments.
 
-**[Explore the HistoRange code and documentation on GitHub](https://github.com/JiayuEllieSu/HistoRange)**
+**[Explore the HistoRange code and documentation on GitHub](https://github.com/superposedly/HistoRange)**
 
 ## JMM 2027 poster
 

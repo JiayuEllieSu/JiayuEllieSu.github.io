@@ -7,9 +7,9 @@ category: project
 kind: "Expository paper"
 materials: "6-page paper (PDF), LaTeX source, example patterns, and C++ code"
 primary_label: "Read paper (PDF)"
-primary_url: "https://github.com/JiayuEllieSu/mahjong-analyzer/blob/main/docs/paper/Mahjong.pdf"
+primary_url: "https://github.com/superposedly/mahjong-analyzer/blob/main/docs/paper/Mahjong.pdf"
 secondary_label: "LaTeX source"
-secondary_url: "https://github.com/JiayuEllieSu/mahjong-analyzer/blob/main/docs/paper/Mahjong.tex"
+secondary_url: "https://github.com/superposedly/mahjong-analyzer/blob/main/docs/paper/Mahjong.tex"
 contributors_label: "Author"
 contributors: "Ellie Su"
 classes: wide
@@ -24,6 +24,6 @@ I constructed eleven patterns for this example and counted the ordered pairs of 
 
 I derive the counting formula and compare it with the results from my [American Mahjong Analyzer]({{ '/projects/american-mahjong-analyzer/' | relative_url }}).
 
-**[Read the exposition (PDF)](https://github.com/JiayuEllieSu/mahjong-analyzer/blob/main/docs/paper/Mahjong.pdf)**
+**[Read the exposition (PDF)](https://github.com/superposedly/mahjong-analyzer/blob/main/docs/paper/Mahjong.pdf)**
 
-[LaTeX source](https://github.com/JiayuEllieSu/mahjong-analyzer/blob/main/docs/paper/Mahjong.tex) · [Example patterns](https://github.com/JiayuEllieSu/mahjong-analyzer/blob/main/docs/paper/card.txt) · [C++ source code](https://github.com/JiayuEllieSu/mahjong-analyzer/blob/main/hand_analyzer.hpp)
+[LaTeX source](https://github.com/superposedly/mahjong-analyzer/blob/main/docs/paper/Mahjong.tex) · [Example patterns](https://github.com/superposedly/mahjong-analyzer/blob/main/docs/paper/card.txt) · [C++ source code](https://github.com/superposedly/mahjong-analyzer/blob/main/hand_analyzer.hpp)

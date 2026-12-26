@@ -7,7 +7,7 @@ kind: Software project
 date: 2026-12-19
 display_date: "Dec 2026–present"
 primary_label: View on GitHub
-primary_url: https://github.com/JiayuEllieSu/dimensional
+primary_url: https://github.com/superposedly/dimensional
 classes: wide
 author_profile: false
 ---

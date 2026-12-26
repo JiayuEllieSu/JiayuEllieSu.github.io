@@ -8,9 +8,9 @@ category: project
 kind: "Mathematical and computational project"
 materials: "Paper (PDF), source code, figures, and reproducibility scripts"
 primary_label: "View source code"
-primary_url: "https://github.com/JiayuEllieSu/circular-stop-optimization"
+primary_url: "https://github.com/superposedly/circular-stop-optimization"
 secondary_label: "Read exposition (PDF)"
-secondary_url: "https://github.com/JiayuEllieSu/circular-stop-optimization/blob/main/paper/Fixed_Budget_Stop_Design_on_Circular_Routes_Theory__Discrete_Benchmarks__and_Observational_Calibration.pdf"
+secondary_url: "https://github.com/superposedly/circular-stop-optimization/blob/main/paper/Fixed_Budget_Stop_Design_on_Circular_Routes_Theory__Discrete_Benchmarks__and_Observational_Calibration.pdf"
 classes: wide
 author_profile: true
 ---
@@ -38,4 +38,4 @@ The separate observational analysis assesses travel-time prediction, **not** the
 
 [View source code]({{ page.primary_url }}) · [Read exposition (PDF)]({{ page.secondary_url }})
 
-[LaTeX manuscript](https://github.com/JiayuEllieSu/circular-stop-optimization/blob/main/paper/transit_final.tex) | [Figures and reproducibility scripts](https://github.com/JiayuEllieSu/circular-stop-optimization#readme)
+[LaTeX manuscript](https://github.com/superposedly/circular-stop-optimization/blob/main/paper/transit_final.tex) | [Figures and reproducibility scripts](https://github.com/superposedly/circular-stop-optimization#readme)

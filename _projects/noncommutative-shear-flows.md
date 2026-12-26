@@ -7,9 +7,9 @@ category: project
 kind: "Computational physics project"
 materials: "Python simulation, numerical results, figures, and project poster"
 primary_label: "View source code"
-primary_url: "https://github.com/JiayuEllieSu/noncommutative-shear-flows"
+primary_url: "https://github.com/superposedly/noncommutative-shear-flows"
 secondary_label: "View poster (PDF)"
-secondary_url: "https://github.com/JiayuEllieSu/noncommutative-shear-flows/blob/main/poster.pdf"
+secondary_url: "https://github.com/superposedly/noncommutative-shear-flows/blob/main/poster.pdf"
 classes: wide
 author_profile: true
 ---
@@ -39,8 +39,8 @@ These measurements distinguish geometric stretching from coarse-grained spatial 
 
 ## Code, poster, and figures
 
-- [Source code and reproduction instructions](https://github.com/JiayuEllieSu/noncommutative-shear-flows)
-- [Project poster (PDF)](https://github.com/JiayuEllieSu/noncommutative-shear-flows/blob/main/poster.pdf)
-- [Stretching comparison](https://github.com/JiayuEllieSu/noncommutative-shear-flows/blob/main/figures/stretching_comparison.png)
-- [Tracer distributions](https://github.com/JiayuEllieSu/noncommutative-shear-flows/blob/main/figures/tracer_protocols.png)
-- [Coarse-grained count variance](https://github.com/JiayuEllieSu/noncommutative-shear-flows/blob/main/figures/count_variance_wide.png)
+- [Source code and reproduction instructions](https://github.com/superposedly/noncommutative-shear-flows)
+- [Project poster (PDF)](https://github.com/superposedly/noncommutative-shear-flows/blob/main/poster.pdf)
+- [Stretching comparison](https://github.com/superposedly/noncommutative-shear-flows/blob/main/figures/stretching_comparison.png)
+- [Tracer distributions](https://github.com/superposedly/noncommutative-shear-flows/blob/main/figures/tracer_protocols.png)
+- [Coarse-grained count variance](https://github.com/superposedly/noncommutative-shear-flows/blob/main/figures/count_variance_wide.png)

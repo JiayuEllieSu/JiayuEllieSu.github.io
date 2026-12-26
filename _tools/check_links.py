@@ -8,7 +8,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import unquote, urljoin, urlsplit
 from urllib.request import Request, urlopen
 
-ORIGIN = "https://jiayuelliesu.github.io"
+ORIGIN = "https://superposedly.github.io"
 LINK_ATTRIBUTES = {
     "a": ("href",), "area": ("href",), "link": ("href",),
     "img": ("src",), "script": ("src",), "iframe": ("src",),
