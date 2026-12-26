@@ -31,6 +31,14 @@ I share a selection of my writing here, including pieces I may still revise. I s
 {% endfor %}
 {% endif %}
 
+## Ongoing Projects
+{: #ongoing-projects }
+
+<article class="creative-entry">
+  <h3><a href="https://github.com/superposedly/the-shoulders-of-giants/blob/main/README.md">The Shoulders of Giants</a></h3>
+  <p>An open-source collection celebrating the lives, ideas, and discoveries of mathematicians, physicists, and scientists throughout history.</p>
+</article>
+
 ## Selected Poetry
 {: #poetry }
 {% if poetry.size > 0 %}
