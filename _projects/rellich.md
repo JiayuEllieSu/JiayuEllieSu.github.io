@@ -3,6 +3,7 @@ layout: single
 title: "Rellich"
 description: "A compiler in early development for turning wave equations into simulations and checking how accurately they reproduce the motion."
 date: 2026-12-26
+display_date: "Dec 2026–present"
 category: project
 kind: "Software project"
 materials: "Project overview on GitHub"
