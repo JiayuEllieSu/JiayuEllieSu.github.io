@@ -7,7 +7,7 @@ classes: wide
 author_profile: false
 ---
 
-<p>Notes on math, physics, and things I’m working on.</p>
+<p>Notes on math, physics, and things I’m working on. <a href="{{ site.substack_url }}">Subscribe on Substack</a></p>
 
 {% assign posts_by_date = site.blog | where_exp: "item", "item.published != false" | sort: "date" | reverse %}
 {% for entry in posts_by_date %}

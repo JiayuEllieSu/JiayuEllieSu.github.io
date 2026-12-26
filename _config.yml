@@ -23,6 +23,7 @@ description: Personal website of Jiayu Ellie Su.
 baseurl: "" # root-domain GitHub Pages site; keep empty to avoid double slashes
 url: "https://superposedly.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 github_username: superposedly
+substack_url: "https://superposedly.substack.com/"
 repository: "superposedly/superposedly.github.io"
 
 comments:
