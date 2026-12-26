@@ -1,6 +1,6 @@
 ---
 title: "I think I missed composing"
-date: 2026-12-25
+date: 2026-12-24
 description: "How long can you go without doing something you love before you start wondering if you still love it?"
 ---
 
