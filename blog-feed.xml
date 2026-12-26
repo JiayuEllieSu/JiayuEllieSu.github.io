@@ -4,7 +4,7 @@ permalink: /blog/feed.xml
 sitemap: false
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-{% assign root = "https://superposedly.github.io/JiayuEllieSu.github.io" %}
+{% assign root = "https://superposedly.github.io" %}
 {% assign posts = site.blog | where_exp: "item", "item.published != false" | sort: "date" | reverse %}
 {% assign link_prefix = 'href="' | append: root | append: '/' %}
 {% assign image_prefix = 'src="' | append: root | append: '/' %}
